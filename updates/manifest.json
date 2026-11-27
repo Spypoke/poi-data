@@ -1,5 +1,5 @@
 {
-  "current_version": 1795132800,
+  "current_version": 1795737600,
   "deltas": [
     {
       "from_version": 0,
@@ -243,6 +243,15 @@
       "poi_count": 9839,
       "delete_count": 2088,
       "file_size": 570958
+    },
+    {
+      "from_version": 1795132800,
+      "to_version": 1795737600,
+      "file": "deltas/delta_1795132800_to_1795737600.db.gz",
+      "sha256": "4df77fd3b581cbe811f9fdab32d04f40bfde7179a1704d181233ed2f2d347103",
+      "poi_count": 9463,
+      "delete_count": 2223,
+      "file_size": 555604
     }
   ]
 }
